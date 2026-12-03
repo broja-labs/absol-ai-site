@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-11-26 · **Version:** 1.0
 
-Absol is a GitHub App operated by Broja Labs (broja.dev), in Toronto, Ontario, Canada that reviews pull requests for accessibility issues. This policy describes what Absol reads, what it sends outside GitHub, what it keeps, and how to stop all of it.
+Absol is a GitHub App operated by Broja labs (broja.dev), in Toronto, Ontario, Canada that reviews pull requests for accessibility issues. This policy describes what Absol reads, what it sends outside GitHub, what it keeps, and how to stop all of it.
 
 ## In short
 
@@ -72,7 +72,7 @@ Absol writes operational logs containing **metadata only**:
 
 **Your source code is not logged.** The service has a diagnostic setting that would log full prompts and responses; it is off in production and is never enabled for the shared service. If it were ever enabled to investigate a problem reported by a specific installation, that installation would be told in advance, the setting would be time-limited, and the resulting log entries deleted afterwards.
 
-Logs are held on **Railway** infrastructure in **us-east1** and retained for **[30] days** per the hosting plan. They are readable only by broja labs operators. No third-party error tracker, metrics or analytics service receives any of this data.
+Logs are held on **Railway** infrastructure in **us-east1** and retained for **30 days** per the hosting plan. They are readable only by Broja labs operators. No third-party error tracker, metrics or analytics service receives any of this data.
 
 ## What is stored
 
@@ -96,7 +96,7 @@ Webhook deliveries are verified with a per-App secret. API credentials are store
 
 ## Legal basis and your rights
 
-Absol processes repository content on behalf of the organisation or user that installed it, in order to provide the review that installation requested. Where GDPR or UK GDPR applies, the lawful basis is performance of a contract (Art. 6(1)(b)) for the review itself and legitimate interests (Art. 6(1)(f)) for operational logging. broja labs is located in Canada and is subject to PIPEDA. A data processing agreement is **available on request**.
+Absol processes repository content on behalf of the organisation or user that installed it, in order to provide the review that installation requested. Where GDPR or UK GDPR applies, the lawful basis is performance of a contract (Art. 6(1)(b)) for the review itself and legitimate interests (Art. 6(1)(f)) for operational logging. Broja labs is located in Canada and is subject to PIPEDA. A data processing agreement is **not currently offered**.
 
 Contributor names and emails are not processed; the only personal data Absol handles is incidental, such as a name appearing in a source comment within a reviewed snippet.
 
@@ -107,6 +107,6 @@ Material changes to this policy will be noted in Absol's release notes and refle
 ## Contact
 
 **ogoelumeze@gmail.com**
-**Broja Labs, Toronto, Ontario, Canada**
+**Broja labs, Toronto, Ontario, Canada**
 
 Questions about this policy, data requests, and deletion requests go to the address above.
